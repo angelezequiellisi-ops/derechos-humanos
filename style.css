@@ -1,0 +1,28 @@
+/* Hoja de estilos del trabajo: Derechos humanos con perspectiva de género. */
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{margin:0;background:#f5f2f8;color:#252a34;font-family:Arial,Helvetica,sans-serif;line-height:1.6;}
+/* Header con imagen de fondo, requisito del trabajo. */
+.hero{min-height:310px;background-image:linear-gradient(rgba(30,20,55,.35),rgba(30,20,55,.45)),url("imagenes/header.png");background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;}
+.hero-overlay{text-align:center;color:white;padding:40px;}
+.hero h1{font-size:clamp(2rem,5vw,4rem);font-weight:800;text-shadow:2px 2px 5px #222;margin:0;}
+.hero p{font-size:1.25rem;margin-top:10px;}
+/* Nav con fondo de color, requisito del trabajo. */
+#navPrincipal{background:#4b3575!important;box-shadow:0 3px 10px rgba(0,0,0,.15);}
+#navPrincipal .nav-link{color:white!important;font-weight:600;}
+#navPrincipal .nav-link:hover{background:#6c4ab6;border-radius:8px;}
+.seccion-principal{background:white;border:1px solid #ddd5e7;border-left:6px solid #6c4ab6;border-radius:12px;padding:25px;box-shadow:0 4px 12px rgba(0,0,0,.07);}
+.imagen-tema{display:block;width:min(100%,700px);margin:20px auto;border-radius:15px;box-shadow:0 5px 15px rgba(0,0,0,.18);}
+.sombra{border:0;box-shadow:0 5px 16px rgba(0,0,0,.10);transition:transform .2s;}
+.sombra:hover{transform:translateY(-4px);}
+.card-img-top{height:190px;object-fit:cover;}
+.tabla-genero{background:white;}
+.lista-destacada{background:white;border-radius:12px;padding:25px 45px;border-left:5px solid #b44772;}
+.volver{position:fixed;right:20px;bottom:20px;z-index:1000;box-shadow:0 3px 10px rgba(0,0,0,.25);}
+/* Cajas y clases usadas para organizar el contenido. */
+.sombra,.seccion-principal,.card{overflow:hidden;}
+footer{background:#2e2540;color:white;margin-top:30px;}
+footer a{color:#f4d8ff;}
+footer a:hover{color:white;}
+footer p{margin:0;}
+@media(max-width:768px){.hero{min-height:240px}.hero-overlay{padding:25px}.seccion-principal{padding:18px}.card-img-top{height:160px}.volver{right:10px;bottom:10px;}}

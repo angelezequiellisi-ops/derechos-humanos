@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLm3Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="style.css">
+  <title>Diversidad y no discriminación</title>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-overlay">
+    <h1>Diversidad y no discriminación</h1>
+    <p>Derechos humanos con perspectiva de género</p>
+  </div>
+</header>
+<nav class="navbar navbar-expand-lg navbar-dark" id="navPrincipal">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="Index.html">DDHH + Género</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="Index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="igualdad_genero.html">Igualdad</a></li>
+        <li class="nav-item"><a class="nav-link" href="violencia_genero.html">Prevención</a></li>
+        <li class="nav-item"><a class="nav-link" href="diversidad.html">Diversidad</a></li>
+        <li class="nav-item"><a class="nav-link" href="experiencia_usuario.html">Experiencia</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<main class="container py-4">
+<!-- Tercera sección temática: diversidad y no discriminación. -->
+<section class="seccion-principal">
+  <h2>Diversidad, identidad y no discriminación</h2>
+  <p>Los derechos humanos reconocen la dignidad de cada persona. Una perspectiva de género invita a respetar las distintas identidades, expresiones de género y formas de construir vínculos, evitando prejuicios y exclusiones.</p>
+  <p>La diversidad no es un problema que deba corregirse. Es una característica de las sociedades. La convivencia democrática requiere <strong>respeto, escucha y libertad</strong> para que cada persona pueda desarrollarse sin violencia.</p>
+  <img src="imagenes/diversidad.png" class="img-fluid imagen-tema" alt="Ilustración sobre diversidad y respeto">
+</section>
+
+<h3 class="mt-4">Conceptos importantes</h3>
+<div class="row g-4">
+  <div class="col-md-4"><div class="card h-100 sombra"><div class="card-body"><h4>Identidad</h4><p>Es la manera en que una persona se reconoce y construye su identidad en relación con su historia y su entorno.</p></div></div></div>
+  <div class="col-md-4"><div class="card h-100 sombra"><div class="card-body"><h4>Expresión</h4><p>Es la forma en que una persona manifiesta aspectos de su identidad mediante su apariencia, comportamiento o comunicación.</p></div></div></div>
+  <div class="col-md-4"><div class="card h-100 sombra"><div class="card-body"><h4>No discriminación</h4><p>Implica evitar diferencias de trato injustificadas que vulneren derechos o generen exclusión.</p></div></div></div>
+</div>
+
+<!-- Componente Bootstrap: modal. -->
+<div class="text-center mt-5"><button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalRespeto">Abrir mensaje sobre respeto</button></div>
+<div class="modal fade" id="modalRespeto" tabindex="-1" aria-labelledby="modalRespetoLabel" aria-hidden="true">
+  <div class="modal-dialog"><div class="modal-content"><div class="modal-header"><h4 class="modal-title" id="modalRespetoLabel">Respeto y convivencia</h4><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div><div class="modal-body"><p>Una sociedad más igualitaria se construye cuando las diferencias no se convierten en motivos de exclusión. <em>Respetar también es reconocer derechos.</em></p></div><div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button></div></div></div>
+</div>
+
+<h5 class="mt-5">Lista de acciones</h5>
+<ul class="lista-destacada">
+  <li>Usar un lenguaje respetuoso.</li>
+  <li>No difundir información personal sin permiso.</li>
+  <li>Evitar burlas y comentarios basados en estereotipos.</li>
+  <li>Escuchar antes de juzgar.</li>
+</ul>
+
+<h6>Una idea para recordar</h6>
+<p>La diversidad y la igualdad se fortalecen cuando las diferencias pueden convivir con los mismos derechos.</p>
+<a class="btn btn-secondary" href="Index.html">Volver al inicio</a>
+</main>
+<footer class="mt-5">
+  <div class="container py-4">
+    <p class="mb-1"><strong>Trabajo práctico de ESI:</strong> Derechos humanos con perspectiva de género.</p>
+    <p class="mb-0">Fuentes: <a href="https://www.argentina.gob.ar/derechoshumanos/proteccion/genero-y-ddhh" target="_blank" rel="noopener">Argentina.gob.ar – Género y Derechos Humanos</a> · <a href="https://www.argentina.gob.ar/justicia/derechofacil/leysimple/educacion-sexual" target="_blank" rel="noopener">Ley de ESI 26.150</a></p>
+  </div>
+</footer>
+<a class="btn btn-secondary volver" href="Index.html">Volver a inicio</a>
+</body>
+</html>

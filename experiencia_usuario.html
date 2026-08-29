@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLm3Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="style.css">
+  <title>Experiencia de usuario</title>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-overlay">
+    <h1>Experiencia de usuario</h1>
+    <p>Derechos humanos con perspectiva de género</p>
+  </div>
+</header>
+<nav class="navbar navbar-expand-lg navbar-dark" id="navPrincipal">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="Index.html">DDHH + Género</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="Index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="igualdad_genero.html">Igualdad</a></li>
+        <li class="nav-item"><a class="nav-link" href="violencia_genero.html">Prevención</a></li>
+        <li class="nav-item"><a class="nav-link" href="diversidad.html">Diversidad</a></li>
+        <li class="nav-item"><a class="nav-link" href="experiencia_usuario.html">Experiencia</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<main class="container py-4">
+<!-- Narración solicitada sobre la experiencia de usuario. -->
+<section class="seccion-principal">
+  <h2>Narración: ¿cómo pensamos la experiencia de usuario?</h2>
+  <p>Para diseñar esta página pensamos primero en una navegación sencilla. La información principal aparece en <strong>Inicio</strong> y desde allí se puede acceder a tres ejes: igualdad, prevención y diversidad. De esta manera, el visitante no necesita leer todo el contenido para encontrar el tema que le interesa.</p>
+  <p>Utilizamos colores contrastantes, títulos claros, imágenes y tarjetas para separar visualmente los contenidos. También incorporamos componentes de Bootstrap para que la página sea más interactiva y ordenada.</p>
+  <p>La idea fue que una persona que no conozca el tema pueda comenzar por la explicación de ESI y luego avanzar hacia los derechos humanos con perspectiva de género. Los botones de regreso permiten volver a Inicio en cualquier momento.</p>
+</section>
+
+<h3>Decisiones de diseño</h3>
+<table class="table table-bordered">
+<thead><tr><th>Elemento</th><th>Decisión</th><th>Objetivo</th></tr></thead>
+<tbody><tr><td>Menú</td><td>5 enlaces claros</td><td>Facilitar la navegación.</td></tr><tr><td>Imágenes</td><td>Ilustraciones relacionadas con el tema</td><td>Dar apoyo visual al contenido.</td></tr><tr><td>Bootstrap</td><td>Cards, alert, accordion, carousel y modal</td><td>Aumentar interacción y organización.</td></tr><tr><td>Botón Inicio</td><td>Visible en las secciones</td><td>Evitar que el usuario se pierda.</td></tr></tbody>
+</table>
+
+<div class="alert alert-info" role="alert"><h4>Objetivo de UX</h4><p>Que la información sea <strong>clara, accesible y fácil de recorrer</strong>, especialmente para una persona que entra por primera vez a la página.</p></div>
+
+<div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasUX" aria-labelledby="offcanvasUXLabel">
+  <div class="offcanvas-header"><h4 id="offcanvasUXLabel">Mapa rápido</h4><button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button></div>
+  <div class="offcanvas-body"><ul><li>Inicio: ESI + Ley 26.150 + introducción.</li><li>Igualdad: derechos y oportunidades.</li><li>Prevención: violencia y cuidados.</li><li>Diversidad: identidad y no discriminación.</li></ul></div>
+</div>
+<button class="btn btn-outline-primary mt-3" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasUX">Ver mapa rápido</button>
+</main>
+<footer class="mt-5">
+  <div class="container py-4">
+    <p class="mb-1"><strong>Trabajo práctico de ESI:</strong> Derechos humanos con perspectiva de género.</p>
+    <p class="mb-0">Fuentes: <a href="https://www.argentina.gob.ar/derechoshumanos/proteccion/genero-y-ddhh" target="_blank" rel="noopener">Argentina.gob.ar – Género y Derechos Humanos</a> · <a href="https://www.argentina.gob.ar/justicia/derechofacil/leysimple/educacion-sexual" target="_blank" rel="noopener">Ley de ESI 26.150</a></p>
+  </div>
+</footer>
+<a class="btn btn-secondary volver" href="Index.html">Volver a inicio</a>
+</body>
+</html>

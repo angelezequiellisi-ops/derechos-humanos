@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLm3Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="style.css">
+  <title>Igualdad de género</title>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-overlay">
+    <h1>Igualdad de género</h1>
+    <p>Derechos humanos con perspectiva de género</p>
+  </div>
+</header>
+<nav class="navbar navbar-expand-lg navbar-dark" id="navPrincipal">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="Index.html">DDHH + Género</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="Index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="igualdad_genero.html">Igualdad</a></li>
+        <li class="nav-item"><a class="nav-link" href="violencia_genero.html">Prevención</a></li>
+        <li class="nav-item"><a class="nav-link" href="diversidad.html">Diversidad</a></li>
+        <li class="nav-item"><a class="nav-link" href="experiencia_usuario.html">Experiencia</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<main class="container py-4">
+<!-- Primera sección temática: igualdad de género. -->
+<section class="seccion-principal">
+  <h2>Igualdad de género y derechos humanos</h2>
+  <p>La igualdad de género parte de una idea fundamental: los derechos humanos corresponden a todas las personas. Sin embargo, las desigualdades sociales pueden hacer que algunas personas encuentren más obstáculos para ejercerlos.</p>
+  <p>La perspectiva de género ayuda a identificar esos obstáculos y a pensar medidas que permitan una <strong>igualdad real de oportunidades y trato</strong>. No significa dar privilegios, sino reconocer desigualdades para poder reducirlas.</p>
+  <img src="imagenes/igualdad_genero.png" class="img-fluid imagen-tema" alt="Ilustración sobre igualdad de género">
+</section>
+
+<h3 class="mt-4">¿Dónde podemos observar la igualdad?</h3>
+<table class="table table-striped table-bordered tabla-genero">
+  <thead><tr><th>Ámbito</th><th>Derecho</th><th>Ejemplo</th></tr></thead>
+  <tbody>
+    <tr><td>Educación</td><td>Acceso y permanencia</td><td>Aprender sin estereotipos ni discriminación.</td></tr>
+    <tr><td>Trabajo</td><td>Igualdad de oportunidades</td><td>Acceder, crecer y recibir trato justo.</td></tr>
+    <tr><td>Participación</td><td>Expresar opiniones</td><td>Participar en espacios sociales y políticos.</td></tr>
+    <tr><td>Vida cotidiana</td><td>Respeto y autonomía</td><td>Tomar decisiones sobre la propia vida.</td></tr>
+  </tbody>
+</table>
+
+<div class="accordion mt-4" id="accordionIgualdad">
+  <div class="accordion-item">
+    <h4 class="accordion-header" id="igOne"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#igCollapseOne">Estereotipos de género</button></h4>
+    <div id="igCollapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionIgualdad"><div class="accordion-body"><p>Son ideas generalizadas sobre cómo deberían comportarse las personas según su género. Pueden influir en juegos, profesiones, tareas domésticas o formas de expresarse.</p></div></div>
+  </div>
+  <div class="accordion-item">
+    <h4 class="accordion-header" id="igTwo"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#igCollapseTwo">Igualdad y oportunidades</button></h4>
+    <div id="igCollapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionIgualdad"><div class="accordion-body"><p>La igualdad busca que el género no sea una barrera para estudiar, trabajar, participar o desarrollar un proyecto de vida.</p></div></div>
+  </div>
+</div>
+
+<h5 class="mt-4">Una mirada cotidiana</h5>
+<p>Pequeñas decisiones también ayudan: repartir tareas sin asumir que corresponden a un género, escuchar opiniones por igual y cuestionar comentarios discriminatorios.</p>
+<h6>Recordá</h6><p><em>La igualdad se construye con respeto y acciones concretas.</em></p>
+</main>
+<footer class="mt-5">
+  <div class="container py-4">
+    <p class="mb-1"><strong>Trabajo práctico de ESI:</strong> Derechos humanos con perspectiva de género.</p>
+    <p class="mb-0">Fuentes: <a href="https://www.argentina.gob.ar/derechoshumanos/proteccion/genero-y-ddhh" target="_blank" rel="noopener">Argentina.gob.ar – Género y Derechos Humanos</a> · <a href="https://www.argentina.gob.ar/justicia/derechofacil/leysimple/educacion-sexual" target="_blank" rel="noopener">Ley de ESI 26.150</a></p>
+  </div>
+</footer>
+<a class="btn btn-secondary volver" href="Index.html">Volver a inicio</a>
+</body>
+</html>
